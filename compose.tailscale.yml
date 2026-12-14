@@ -17,7 +17,7 @@ services:
       - ${RELAB_CONFIG:-./config}:/config
       - ${RELAB_DATA:-./data}:/data
   ts-proxy:
-    image: ghcr.io/lucasew/ts-proxy:0.14.0
+    image: ghcr.io/lucasew/ts-proxy:0.16.5@sha256:67d3a7541bb4952027dab751cabd91c0202c0b67e38f82bc381fc8076730d138
     container_name: ${RELAB_HOSTNAME:-relab}-ts-proxy
     depends_on:
       - relab
