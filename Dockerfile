@@ -1,5 +1,5 @@
-# syntax=docker/dockerfile:1
-FROM lscr.io/linuxserver/webtop:debian-xfce
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+FROM lscr.io/linuxserver/webtop:debian-xfce@sha256:a7c5bbc1e58740703f8cd317eaa3a2b019d611f9c99520c7928752a36ec48531
 
 ENV TITLE=relab \
     MISE_DATA_DIR=/mise \
